@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLARIS — Học CSS Selector từ con số 0</title>
+<meta name="description" content="Học CSS selector theo phong cách vũ trụ: 8 trạm, lab tương tác chấm điểm tự động, máy đo specificity, sân chơi và nhiệm vụ dựng hoàn chỉnh một trang web.">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body data-page="home">
+
+<main>
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Học viện Solaris · CSS Selector Dojo</span>
+        <h1 class="hero-title">
+          Từ <span class="grad-text">quỹ đạo số 0</span>
+          <span class="line-2">tới trang web của bạn.</span>
+        </h1>
+        <p class="hero-lead">
+          Không cần biết gì về CSS. Bạn sẽ đi qua <strong>8 trạm</strong>, viết từng selector trong
+          lab chấm điểm trực tiếp, đo độ ưu tiên bằng máy quét, và kết thúc bằng một
+          <strong>trang web thật</strong> do chính tay bạn tô màu.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" id="startBtn" href="lesson.html?c=1">Bắt đầu miễn phí</a>
+          <a class="btn btn-ghost btn-lg" href="galaxy.html">Xem bản đồ 8 trạm</a>
+        </div>
+        <p class="hero-install" id="startHint">Không cần cài đặt · Tiến độ lưu ngay trong trình duyệt</p>
+        <div class="hero-tags">
+          <span class="chip cyan"><i class="dot"></i><span data-count="labs">23</span> lab tương tác</span>
+          <span class="chip violet">8 bài kiểm tra</span>
+          <span class="chip mint">Máy đo specificity</span>
+          <span class="chip plain">:hover · :has() · ::before</span>
+        </div>
+      </div>
+
+      <div class="system" aria-hidden="true">
+        <div class="system-glow"></div>
+        <div class="system-grid"></div>
+        <div class="orbit o1"><span class="node"></span></div>
+        <div class="orbit o2"><span class="node"></span></div>
+        <div class="planet-main"></div>
+        <span class="system-moon"></span>
+        <div class="sys-tag t1"><span class="badge">CLASS</span><span class="code">.card.active</span></div>
+        <div class="sys-tag t2"><span class="badge">ID</span><span class="code">#hero-title</span></div>
+        <div class="sys-tag t3"><span class="badge">PSEUDO</span><span class="code">.nav a:hover</span></div>
+        <span class="system-caption">ORBIT MAP · LEVEL 00 → 08</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STATS ============================= -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stat-cell">
+        <div class="stat-num">08</div>
+        <div class="stat-label">Trạm kiến thức<span class="mono-tag">TỪ ZERO TỚI PRO</span></div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" data-count="labs">23</div>
+        <div class="stat-label">Lab chấm điểm trực tiếp<span class="mono-tag">REAL-TIME FEEDBACK</span></div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" data-count="refs">46</div>
+        <div class="stat-label">Selector trong bảng tra<span class="mono-tag">SEARCHABLE</span></div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">11</div>
+        <div class="stat-label">Nhiệm vụ cuối trên trang thật<span class="mono-tag">FINAL MISSION</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== FEATURES =========================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Cách học</span>
+        <h2>Không đọc lý thuyết suông.<br>Viết selector ngay.</h2>
+        <p>Mọi khái niệm đều đi kèm một khung DOM nhỏ để bạn thử, sai, sửa và thấy kết quả đổi màu tức thì.</p>
+      </div>
+      <div class="roadmap-grid three">
+        <article class="glow-card hoverable feature-card c1 reveal">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m8 6-5 6 5 6M16 6l5 6-5 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Lab có chấm điểm</h3>
+          <p>Gõ selector vào ô, bấm Kiểm tra. Hệ thống tự đối chiếu các phần tử bạn chọn, báo đúng/sai và gợi ý từng bước — không đoán mò.</p>
+        </article>
+        <article class="glow-card hoverable feature-card c2 reveal d1">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Máy đo độ ưu tiên</h3>
+          <p>Dán bất kỳ selector nào để xem bộ điểm (a, b, c). Hiểu vì sao <code>#id</code> thắng <code>.class</code> và cách <code>:where()</code> xoá điểm.</p>
+        </article>
+        <article class="glow-card hoverable feature-card c3 reveal d2">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 4v6h6M8 14h8M8 17h5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Kết thúc bằng trang thật</h3>
+          <p>Nhiệm vụ Nova cho bạn HTML hoàn chỉnh nhưng CSS trống. Bạn viết 11 quy tắc selector để làm sống lại toàn bộ giao diện và nhận 500 XP.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== ROADMAP =========================== -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lộ trình</span>
+        <h2>Bốn chặng, tám trạm, một trang web</h2>
+        <p>Từ chọn thẻ đơn giản nhất đến những selector nâng cao — mỗi bước chỉ cần bước trước đó.</p>
+      </div>
+      <div class="roadmap-grid">
+        <article class="glow-card hoverable roadmap-card c1 reveal">
+          <div class="num">CHẶNG 01</div>
+          <h3>Nền tảng</h3>
+          <p>Thẻ, class, id và cách CSS khớp vào HTML. Viết được những selector đầu tiên mà không sợ sai.</p>
+          <div class="mini-code"><span class="chip plain">p { }</span> <span class="chip plain">.card</span> <span class="chip plain">#hero</span></div>
+        </article>
+        <article class="glow-card hoverable roadmap-card c3 reveal d1">
+          <div class="num">CHẶNG 02</div>
+          <h3>Kết hợp</h3>
+          <p>Nhóm selector, chọn con/cháu, anh em kề nhau và thuộc tính — những công cụ chính xác nhất.</p>
+          <div class="mini-code"><span class="chip plain">.card &gt; p</span> <span class="chip plain">[href^="https"]</span></div>
+        </article>
+        <article class="glow-card hoverable roadmap-card c5 reveal d2">
+          <div class="num">CHẶNG 03</div>
+          <h3>Trạng thái &amp; ưu tiên</h3>
+          <p>Hover, focus, first-child, ::before và cuộc chiến specificity. Biết vì sao màu của bạn không hiện.</p>
+          <div class="mini-code"><span class="chip plain">:hover</span> <span class="chip plain">:nth-child(2)</span> <span class="chip plain">::after</span></div>
+        </article>
+        <article class="glow-card hoverable roadmap-card c8 reveal d3">
+          <div class="num">CHẶNG 04</div>
+          <h3>Tự dựng giao diện</h3>
+          <p>Nhận trang Nova, viết toàn bộ selector cho header, hero, card, footer và kiểm tra từng yêu cầu.</p>
+          <div class="mini-code"><span class="chip plain">.site-header { }</span> <span class="chip plain">.card.featured</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== STATIONS =========================== -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Bản đồ trạm</span>
+        <h2>Tám trạm trên một quỹ đạo</h2>
+        <p>Trạm đầu luôn mở. Hoàn thành đủ lab và bài kiểm tra của một trạm để mở trạm kế tiếp.</p>
+      </div>
+      <div class="station-preview" id="stationPreview"></div>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-ghost" href="galaxy.html">Mở bản đồ đầy đủ</a>
+        <a class="btn btn-quiet" href="cheatsheet.html">Tra nhanh selector</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== MISSION =========================== -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="hero-grid" style="align-items:center">
+        <div>
+          <span class="eyebrow">Sứ mệnh cuối</span>
+          <h2 style="font-size:clamp(30px,4.4vw,46px);margin:10px 0 18px">Đưa trạm Nova<br><span class="grad-text">trở lại ánh sáng.</span></h2>
+          <p style="color:var(--muted);font-size:16px;line-height:1.85;max-width:500px;margin-bottom:24px">
+            Một trang web hoàn chỉnh nằm đó — đúng cấu trúc, đủ nội dung — nhưng toàn bộ giao diện bị mất
+            CSS. Nhiệm vụ của bạn: viết các selector còn thiếu để khôi phục màu sắc, bố cục và trạng thái.
+            Hệ thống chấm từng yêu cầu ngay khi bạn gõ.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px">
+            <span class="chip amber">11 yêu cầu</span>
+            <span class="chip cyan">Preview trực tiếp</span>
+            <span class="chip mint">+500 XP</span>
+          </div>
+          <a class="btn btn-primary" href="mission.html">Xem nhiệm vụ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="mockup-wrap">
+          <div class="mockup">
+            <div class="mockup-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">nova-station.dev</span></div>
+            <div class="mock-stage">
+              <div class="mock-nav">
+                <span class="mock-logo">NOVA</span>
+                <span class="mock-links"><span class="on">Trạm</span><span>Thiết bị</span><span>Liên hệ</span></span>
+              </div>
+              <div class="mock-hero">
+                <div class="mock-eyebrow">TRẠM KHÔNG GIAN NOVA</div>
+                <div class="mock-title">Ánh sáng <span>trở lại</span></div>
+                <p class="mock-sub">Bạn viết selector. Giao diện tự khôi phục. Từng khu vực sáng lên khi yêu cầu được đáp ứng.</p>
+                <span class="mock-btn">Khám phá</span>
+                <span class="mock-btn ghost">Tài liệu</span>
+              </div>
+              <div class="mock-cards">
+                <div class="mock-card"><div class="mc-tag">MODULE 01</div><h4>Năng lượng</h4><p>Lõi phản ứng đã ổn định trở lại.</p></div>
+                <div class="mock-card"><div class="mc-tag">MODULE 02</div><h4>Điều hướng</h4><p>Quỹ đạo được tính lại theo tọa độ mới.</p></div>
+                <div class="mock-card"><div class="mc-tag">MODULE 03</div><h4>Liên lạc</h4><p>Kênh vô tuyến nối lại với Trái Đất.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-note"><span class="label">KIỂM TRA TỰ ĐỘNG</span><span class="tick">✓</span> .site-header { … } <br><span class="tick">✓</span> .nav-link.active { … }</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA ============================== -->
+  <section class="section tight" style="padding-bottom:110px">
+    <div class="container">
+      <div class="glow-card" style="padding:56px 40px;text-align:center;position:relative;overflow:hidden">
+        <div style="position:absolute;inset:0;background:radial-gradient(60% 90% at 50% 0%,rgba(167,139,250,.16),transparent 65%);pointer-events:none"></div>
+        <span class="eyebrow center" style="margin-inline:auto">Bắt đầu hôm nay</span>
+        <h2 style="font-size:clamp(30px,4.4vw,48px);max-width:720px;margin:14px auto 16px">Trạm 01 mất khoảng 15 phút.<br>Trang web đầu tiên thì không xa.</h2>
+        <p style="color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:15.5px;line-height:1.8">Không đăng ký, không cài đặt. Chỉ cần một trình duyệt và sự tò mò.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative">
+          <a class="btn btn-primary btn-lg" id="ctaStart" href="lesson.html?c=1">Vào Trạm 01</a>
+          <a class="btn btn-ghost btn-lg" href="playground.html">Thử sân chơi trước</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/parser.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
